@@ -1,0 +1,8 @@
+**/input.txt
+**/bin/
+**/obj/
+.direnv/
+.idea/
+.vscode/
+*.user
+*.suo
